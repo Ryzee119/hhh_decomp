@@ -1,0 +1,18 @@
+# Build outputs
+build/
+*.obj
+*.OBJ
+*.map
+*.MAP
+*.lnk
+*.LNK
+
+# Python caches
+__pycache__/
+*.py[cod]
+
+# Editor settings
+.vscode/
+
+# Local copyrighted game assets (not redistributed)
+hugos-house-of-horrors/
