@@ -10,6 +10,8 @@ A 100% byte-for-byte matching C89 decompilation of ***Hugo's House of Horrors* v
 
 This repository contains decompiled C source code and the minimal compiler toolchain needed to reproduce `HHH.EXE` for educational and preservation purposes. **No copyrighted game assets (`.ART`, `.PIX`, `.FON`, `.B`, `.O`, `.OB`, etc.) or original `HHH.EXE` binary are included.** You must supply your own legally obtained copy of *Hugo's House of Horrors* v2.0 to play the compiled executable.
 
+This decompilation, build tooling, and documentation were created with the assistance of AI. While the compiled output is verified byte-for-byte identical to the original `HHH.EXE`, variable names, function names, types, and comments are reconstructed approximations rather than the original author's source code.
+
 ## Requirements
 
 - **Windows** (x64)
